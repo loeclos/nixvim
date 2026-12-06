@@ -24,25 +24,37 @@
               };
               inlayHints = {
                 bindingModeHints = {
-                  enable = true;
+                  enable = false;
+                };
+                chainingHints = {
+                  enable = false;
+                };
+                closingBraceHints = {
+                  enable = false;
                 };
                 closureReturnTypeHints = {
-                  enable = "always";
+                  enable = "never";
                 };
                 discriminantHints = {
-                  enable = "always";
+                  enable = "never";
                 };
                 expressionAdjustmentHints = {
-                  enable = "always";
+                  enable = "never";
                 };
                 implicitDrops = {
-                  enable = true;
+                  enable = false;
                 };
                 lifetimeElisionHints = {
-                  enable = "always";
+                  enable = "never";
+                };
+                parameterHints = {
+                  enable = true;
                 };
                 rangeExclusiveHints = {
-                  enable = true;
+                  enable = false;
+                };
+                typeHints = {
+                  enable = false;
                 };
               };
             };

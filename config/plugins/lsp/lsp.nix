@@ -24,12 +24,12 @@
           settings = {
             hint = {
               enable = true;
-              arrayIndex = "Auto";
-              await = true;
+              arrayIndex = "Disable";
+              await = false;
               paramName = "All";
-              paramType = true;
-              semicolon = "SameLine";
-              setType = true;
+              paramType = false;
+              semicolon = "Disable";
+              setType = false;
             };
           };
         };
@@ -59,22 +59,22 @@
               };
               inlayHints = {
                 enumMemberValues = {
-                  enabled = true;
+                  enabled = false;
                 };
                 functionLikeReturnTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
                 parameterNames = {
-                  enabled = "literals";
+                  enabled = "all";
                 };
                 parameterTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
                 propertyDeclarationTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
                 variableTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
               };
             };
@@ -87,22 +87,22 @@
               };
               inlayHints = {
                 enumMemberValues = {
-                  enabled = true;
+                  enabled = false;
                 };
                 functionLikeReturnTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
                 parameterNames = {
-                  enabled = "literals";
+                  enabled = "all";
                 };
                 parameterTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
                 propertyDeclarationTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
                 variableTypes = {
-                  enabled = true;
+                  enabled = false;
                 };
               };
             };
@@ -119,13 +119,13 @@
           settings = {
             gopls = {
               hints = {
-                assignVariableTypes = true;
-                compositeLiteralFields = true;
-                compositeLiteralTypes = true;
-                constantValues = true;
-                functionTypeParameters = true;
+                assignVariableTypes = false;
+                compositeLiteralFields = false;
+                compositeLiteralTypes = false;
+                constantValues = false;
+                functionTypeParameters = false;
                 parameterNames = true;
-                rangeVariableTypes = true;
+                rangeVariableTypes = false;
               };
             };
           };
