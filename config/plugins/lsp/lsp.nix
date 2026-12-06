@@ -26,7 +26,7 @@
               enable = true;
               arrayIndex = "Auto";
               await = true;
-              paramName = "All";
+              paramName = "Disable";
               paramType = true;
               semicolon = "SameLine";
               setType = true;
@@ -65,7 +65,7 @@
                   enabled = true;
                 };
                 parameterNames = {
-                  enabled = "literals";
+                  enabled = "none";
                 };
                 parameterTypes = {
                   enabled = true;
@@ -93,7 +93,7 @@
                   enabled = true;
                 };
                 parameterNames = {
-                  enabled = "literals";
+                  enabled = "none";
                 };
                 parameterTypes = {
                   enabled = true;
@@ -124,7 +124,7 @@
                 compositeLiteralTypes = true;
                 constantValues = true;
                 functionTypeParameters = true;
-                parameterNames = true;
+                parameterNames = false;
                 rangeVariableTypes = true;
               };
             };
